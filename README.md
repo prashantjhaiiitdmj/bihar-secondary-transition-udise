@@ -15,10 +15,12 @@ This repository contains the district-level aggregated dataset, statistical mode
 ## Key Determinants Evaluated
 1. Secondary-to-upper-primary school ratio (institutional continuity)
 2. Composite school share (Classes 6–10 integrated campuses)
-3. Secondary Pupil–Teacher Ratio (PTR) and subject-teacher availability
-4. Student–Classroom Ratio (SCR)
-5. Functional girls' sanitation, electricity, ICT, and basic amenities
-
+4. Secondary Pupil–Teacher Ratio (PTR) and subject-teacher availability
+5. Student–Classroom Ratio (SCR)
+6. Functional girls' sanitation, electricity, ICT, and basic amenities
+7. 
+## Citation
+> Jha, P. K., & Raj, N. (2026). *School-Level Determinants of Middle-to-Secondary Transition Loss Across All 38 Districts of Bihar: An Empirical Analysis Using UDISE+ (2025-26) Data*. SSRN Working Paper No. 7771058.
 ## Reproducibility
 ```bash
 pip install -r requirements.txt
